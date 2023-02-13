@@ -1,0 +1,2 @@
+A la pràctica he utilitzat el compte de l'any pasat i per tant no he hagut de crear un compte nou a github.
+Per al personal acces token he hagut d'anar a settings de la compte, despres a l'opció de developer settings i finalment a personal acces token he generat el token y a aquest token li he donat tots el spermisos possibles ja que nomes l'utilitzare jo. Al generar el token s'ha creat una serie de caracters que es el propi token y aquests caracters els he guardat per utilitzar en un futur.
